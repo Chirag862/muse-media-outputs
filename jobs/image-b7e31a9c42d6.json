@@ -3,10 +3,10 @@
   "type": "image",
   "prompt": "Create a premium devotional visual for a Shree Ram bhakti channel: a dignified, serene depiction of Lord Ram standing with a traditional bow, subtle golden halo, refined temple-inspired detailing, warm natural saffron and muted gold tones, soft cinematic lighting, realistic painterly finish, calm sacred atmosphere, clean uncluttered composition, no text, no watermark, vertical 9:16.",
   "aspect_ratio": "9:16",
-  "status": "queued",
+  "status": "done",
   "created_at": "2026-12-04T20:19:00+00:00",
-  "updated_at": "2026-12-04T20:19:00+00:00",
+  "updated_at": "2026-12-04T20:22:22Z",
   "error": null,
-  "output_file": null,
-  "github_url": null
+  "output_file": "image-b7e31a9c42d6.png",
+  "github_url": "https://raw.githubusercontent.com/Chirag862/muse-media-outputs/main/outputs/image-b7e31a9c42d6.png"
 }
